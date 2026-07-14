@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pymongo
+python-dotenv
+langchain
+langchain-community
+google-generativeai
+google-genai
+sentence-transformers
+pypdf
+python-multipart
+langchain-text-splitters
+langchain-huggingface
+chardet
